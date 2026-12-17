@@ -1,11 +1,11 @@
 #include <stdio.h>
-int zh(int m,int n)
+long long zh(long long m,long long n)
 {
     if(n<0)
         return 0;
-    else if(n=0)
+    else if(n==0)
         return 1;
-    else if(n=1)
+    else if(n==1)
         return m;
     else if(m<2*n)
         return zh(m,m-n);
@@ -15,9 +15,9 @@ int zh(int m,int n)
 }
 int main()
 {
-    int m,n;
-    scanf("%d %d",&m,&n);
-    printf("%d",zh(m,n));
+    long long m,n;
+    scanf("%lld %lld",&m,&n);
+    printf("%lld",zh(m,n));
     return 0;
     
 

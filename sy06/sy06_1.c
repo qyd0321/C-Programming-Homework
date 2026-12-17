@@ -15,7 +15,7 @@ int main()
     x=a-c;
     y=b-d;
     if(y<0)
-        printf("%.2f+%.2fi",x,-y);
+        printf("%.2f-%.2fi",x,-y);
     else if(y==0.0)
         printf("%.2f",x);
     else

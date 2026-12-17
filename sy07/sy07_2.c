@@ -6,7 +6,7 @@ double hm(int n,double x)
     else if(n==1)
         return 2*x;
     else
-        return 2*x*hm(n-1,x)-2*n*hm(n-2,x);
+        return 2*x*hm(n-1,x)-2*(n-1)*hm(n-2,x);
 }
 int main()
 {
