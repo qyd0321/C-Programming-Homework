@@ -1,0 +1,1 @@
+{"name":"Local: sy04_8","url":"d:\\vsnew\\Project1\\程序设计基础学习通作业\\sy04\\sy04_8.c","tests":[{"id":1791965281114,"input":"3\n1 2 3\n1 2 3\n1 2 3","output":"1 1 1\n2 2 2\n3 3 3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\vsnew\\Project1\\程序设计基础学习通作业\\sy04\\sy04_8.c","group":"local","local":true}

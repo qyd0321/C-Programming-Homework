@@ -1,0 +1,1 @@
+{"name":"Local: sy06_1","url":"d:\\vsnew\\Project1\\程序设计基础学习通作业\\sy06\\sy06_1.c","tests":[{"id":1794470030127,"input":"2.3 3.5 5.2 0.4","output":""},{"id":1794470052944,"input":"3.3 4.5 3.3 -4.5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\vsnew\\Project1\\程序设计基础学习通作业\\sy06\\sy06_1.c","group":"local","local":true}
