@@ -39,12 +39,19 @@ void freeList(Node *head) {
 
 int isPalindrome(Node *head) {
     Node *p,*q;
-    p=q=head;
-    while(p->next!=NULL)
+    Node *head2,*t;
+    head2=NULL;
+    while(p!=NULL)
     {
+        t=(Node * )malloc(sizeof(Node));
+        t->data=p->data;
+        t->next=head2;
+        head2=t;
         p=p->next;
     }
-    while(p!=q)
+    p=head;
+    q=head2;
+    while(p!=NULL)
     {
         if(p->data!=q->data)
             return 0;
@@ -52,7 +59,6 @@ int isPalindrome(Node *head) {
         q=q->next;
     }
     return 1;
-    
 }
 
 int main(void) {
