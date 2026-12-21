@@ -38,21 +38,24 @@ void freeList(Node *head) {
 }
 
 Node *sortList(Node *head) {
-    Node *p,*p0;
+    if(head==NULL)
+        return head;
+    Node *p,*q;
     p=head;
-    p0=NULL;
-    while(p->next!=NULL)
+    q=head;
+    for(p=head;p->next!=NULL;p=p->next)
     {
-        while(0)
-        if(p->data>p->next->data)
+        for(q=head;q->next!=NULL;q=q->next)
         {
-            int t=p->data;
-            p->data=p->next->data;
-            p->next->data=t;
-
+            if(q->data>q->next->data)
+            {
+                int t=q->data;
+                q->data=q->next->data;
+                q->next->data=t;
+            }
         }
-        p=p->next;
     }
+    return head;
     
 }
 
